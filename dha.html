@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday 🎂</title>
+    <link rel="stylesheet" href="dham.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎉 Happy Birthday  Dhammdeep🎂</h1>
+
+    <div class="gallery">
+        <img src="image.png" alt="Photo 1">
+        <img src="image.png" alt="Photo 2">
+    </div>
+
+    <p class="message" id="msg"></p>
+
+    <div id="time"></div>
+
+    <button onclick="toggleMusic()">🎵 Play / Pause</button>
+</div>
+
+<!-- Hearts -->
+<div class="hearts"></div>
+
+<audio id="music" src="song.mp3" loop></audio>
+
+<script>
+    // Live Time
+    function updateTime() {
+        const now = new Date();
+        document.getElementById("time").innerHTML = now.toLocaleTimeString();
+    }
+    setInterval(updateTime, 1000);
+
+    // Typewriter Message
+    const text = "Tum sirf special nahi ho... tum meri smile ka reason ho 💖";
+    let i = 0;
+
+    function typeEffect() {
+        if (i < text.length) {
+            document.getElementById("msg").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typeEffect, 50);
+        }
+    }
+    typeEffect();
+
+    // Music Control
+    function toggleMusic() {
+        const music = document.getElementById("music");
+        if (music.paused) {
+            music.play();
+        } else {
+            music.pause();
+        }
+    }
+
+    // Hearts Animation
+    setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.innerHTML = "❤️";
+        
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 4000);
+    }, 300);
+</script>
+
+</body>
+</html>

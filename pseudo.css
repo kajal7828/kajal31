@@ -1,0 +1,55 @@
+.button{
+    background:red;
+    border:none;
+    padding:10px 20px;
+    border-radius: 10px;
+    color:white;
+    box-shadow: 0 5px 10px rgb(167,166,166);
+
+}
+
+button:hover{
+    background: blue;
+
+}
+
+input:focus{
+    border:2px solid blue;
+    outling:none;
+
+}
+
+button:active{
+    transform: translateY(20px);
+
+}
+
+li.first-child{
+    color:red;
+
+}
+
+li.last-child{
+    color:blue;
+}
+li.nth_child(2){
+    color:pink;
+
+}
+
+table{
+    width: 400px;
+    border-collapse:collapse;
+
+
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+
+}
+
+tr:nth-child(1){
+    background: rgb(233,209,255);
+}

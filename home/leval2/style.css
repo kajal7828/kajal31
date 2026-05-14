@@ -1,0 +1,39 @@
+div{
+    height: 150px;
+    width:150px ;
+    background-color: blue;
+    border: 3px solid crimson;
+    border-radius: 20%;
+    padding-right: 0%;
+    padding: 1px  2px 3px 4px;
+    margin-top: 25px;
+    margin: 1px 2px 3px 4px;
+}
+.main1{
+    background-color: rgb(9, 9, 153);
+    border-radius: 50%;
+}
+.main2{
+    background-color: rgb(227, 11, 11);
+    border-radius: 50%;
+}
+
+.main3{
+    background: rgb(30, 208, 51);
+    border-radius: 50%;
+    b
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+#navbar{
+    height: 60px;
+    background-color:#070101;
+}
+button{
+    background-color: aliceblue;
+    text-align: center;
+}

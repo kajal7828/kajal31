@@ -1,0 +1,14 @@
+.card {
+    width: 200px;
+    height: 120px;
+    background: palevioletred;
+    box-shadow: 0 5px 10px rgba(0,0,0,0,1);
+}
+.card:hover {
+    background: greenyellow;
+    width: 150px;
+    transform: translateY(-10px);
+}
+
+/* pseudo class */
+

@@ -1,0 +1,37 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: black;
+}
+.nav h1{
+    display: flex;
+    color: aliceblue;
+}
+.menu a{
+    display: flex;
+    text-decoration: none;
+    color: aliceblue;
+
+}
+.menu{
+    display: flex;
+    gap: 10px;
+    
+}
+#about{
+  padding: 40px;
+  background-color: #111;
+  color: white;
+}
+
+#about h1{
+  color: gold;
+}
+
+.parent {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    justify-content: space-around;
+}
